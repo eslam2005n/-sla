@@ -1,0 +1,6 @@
+{
+  "name": "PulseWave — Offline-First Media Player",
+  "description": "An offline-first media player with Web Audio API equalizer, sync lyrics, video subtitles, A-B loop, playlists, YouTube import, and audio extractor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
